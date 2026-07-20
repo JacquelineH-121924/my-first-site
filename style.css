@@ -1,0 +1,22 @@
+/* Change the overall background and font */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* Style the main heading */
+h1 {
+  color: #2b5288;
+  border-bottom: 2px solid #2b5288;
+  padding-bottom: 10px;
+}
+
+/* Style the paragraph */
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
